@@ -1,0 +1,22 @@
+{
+  "project_id": "92530910f3214a56bd263302e5e7dee1",
+  "segment_count": 3,
+  "status": "complete",
+  "runtime_seconds": 13.329,
+  "corrected_segment": "1",
+  "corrected_label": "sad",
+  "verified": [
+    "real model worker",
+    "import",
+    "energy segmentation",
+    "stored features",
+    "correction persisted on reload",
+    "JSON/CSV/SRT responses saved",
+    "audio range endpoint"
+  ],
+  "not_yet_verified": [
+    "browser playback",
+    "browser filters",
+    "visual layout"
+  ]
+}

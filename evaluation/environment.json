@@ -1,0 +1,30 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "dependencies": {
+    "torch": "2.15.0",
+    "funasr": "1.4.27",
+    "modelscope": "1.40.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "flask": "3.1.3"
+  },
+  "torch_threads": 4,
+  "device": "cpu",
+  "manifest_sha256": "83f17aa8ee4df828c5df90d44714d69a28d5bad3bbf9560cbe0ac6ab74d97374",
+  "model_files": {
+    "model.pt": "60710b5aae1dbe69bdac8920028fb05882d4314fd09031922b4b61ee9e7aadbd",
+    "config.yaml": "50674ec187406b4f1208925594ceaf1f28f16a22333b5f2ac5b3d0cbffdd670e",
+    "tokens.txt": "654625c18ef0f0583441a3b811c20904f2cf30febb716f32e14810b8e6bb715c",
+    "publisher_manifest.json": "0027a4234f03c071ec0f662dcf51920350ef56c5fe2d83b25b3326e3a0de8ce3"
+  },
+  "model_dir": "C:\\Users\\86180\\Documents\\ChatGPT\\5772report\\speech_tagger\\models\\emotion2vec_plus_base",
+  "target_sr": 16000,
+  "resampling": "scipy.signal.resample_poly; strongest mean-square channel",
+  "thresholds": {
+    "top_score": 0.55,
+    "margin": 0.15
+  }
+}

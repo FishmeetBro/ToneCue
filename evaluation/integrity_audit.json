@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "samples": 168,
+  "unique_actor_class_cells": 168,
+  "original_hashes_verified": 168,
+  "raw_vectors_length": 9,
+  "correct": 152,
+  "perfect_actor_groups": 16,
+  "checks": [
+    "frozen manifest hash matches environment",
+    "all input SHA256 values match saved original WAVs",
+    "one original per actor/class",
+    "raw top labels agree with full score vectors",
+    "complete model vectors retained",
+    "aggregate correct count agrees"
+  ]
+}

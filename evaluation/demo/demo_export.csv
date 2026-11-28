@@ -1,0 +1,4 @@
+﻿source_sha256,segment_id,start_sec,end_sec,model_label,suggested_label,corrected_label,effective_label
+436f0ab8a902777c59c4a0e65a09adf04dae632e29acaa7329dd88a5bba01b63,1,1.89,3.37,neutral,neutral,sad,sad
+436f0ab8a902777c59c4a0e65a09adf04dae632e29acaa7329dd88a5bba01b63,2,6.17,8.27,happy,happy,,happy
+436f0ab8a902777c59c4a0e65a09adf04dae632e29acaa7329dd88a5bba01b63,3,10.93,12.59,neutral,neutral,,neutral

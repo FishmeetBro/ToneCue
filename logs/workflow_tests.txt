@@ -1,0 +1,31 @@
+test_later_audio_covered (test_features.FeatureTests.test_later_audio_covered) ... ok
+test_short_tail (test_features.FeatureTests.test_short_tail) ... ok
+test_silence_missing (test_features.FeatureTests.test_silence_missing) ... ok
+test_exports_exact_times_and_effective_labels (test_robustness.RobustnessTests.test_exports_exact_times_and_effective_labels) ... ok
+test_invalid_labels_and_identifiers (test_robustness.RobustnessTests.test_invalid_labels_and_identifiers) ... ok
+test_malformed_and_wrong_extension (test_robustness.RobustnessTests.test_malformed_and_wrong_extension) ... ok
+test_model_failure_retains_source_and_correction (test_robustness.RobustnessTests.test_model_failure_retains_source_and_correction) ... Traceback (most recent call last):
+  File "E:\����\�����Ŀγ�\Term1\(ELEG5772) Audio Signal Processing\Project\ToneCue\app.py", line 114, in analyze
+    model=load_model();x,sr=sf.read(path_for(pid)/'analysis.wav',dtype='float32')
+          ^^^^^^^^^^^^
+  File "C:\Users\86180\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\86180\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\86180\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\mock.py", line 1198, in _execute_mock_call
+    raise effect
+RuntimeError: Injected model unavailable for test
+ok
+test_nonfinite_empty_and_excessive_duration (test_robustness.RobustnessTests.test_nonfinite_empty_and_excessive_duration) ... ok
+test_resampling_phase_and_fixed_boundaries (test_robustness.RobustnessTests.test_resampling_phase_and_fixed_boundaries) ... ok
+test_original_coordinates_corrections_and_exports (test_workflow.WorkflowTests.test_original_coordinates_corrections_and_exports) ... ok
+test_reject_cross_origin_mutation (test_workflow.WorkflowTests.test_reject_cross_origin_mutation) ... ok
+test_review_scores_and_invalid_model_output (test_workflow.WorkflowTests.test_review_scores_and_invalid_model_output) ... ok
+test_silence_and_resampling (test_workflow.WorkflowTests.test_silence_and_resampling) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.360s
+
+OK

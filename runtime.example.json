@@ -1,0 +1,4 @@
+{
+  "python": ".venv\\Scripts\\python.exe",
+  "model_dir": "models/emotion2vec_plus_base"
+}

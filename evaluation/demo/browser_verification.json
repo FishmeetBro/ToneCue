@@ -1,0 +1,25 @@
+{
+  "project_id": "e0f949e831494ffe83e6210810147736",
+  "status": "verified",
+  "checks": [
+    "browser WAV import",
+    "three original-timeline energy segments",
+    "real asynchronous model analysis",
+    "model complete after 13.182 seconds",
+    "whole-segment features visibly rendered",
+    "excerpt playback start and automatic stop observed",
+    "manual sad correction",
+    "corrected-only filter shows one row",
+    "reload preserves correction",
+    "three browser exports downloaded",
+    "CSV and JSON times and effective labels match",
+    "SRT contains correction"
+  ],
+  "screenshots": [
+    "01_prepared.png",
+    "02_analyzed.png",
+    "03_corrected_filter.png",
+    "04_features.png"
+  ],
+  "note": "Correction is a deliberate workflow test, not a new ground-truth annotation. Public constructed track excluded from accuracy sample count."
+}

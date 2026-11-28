@@ -1,0 +1,32 @@
+# Local settings and imported audio
+runtime.json
+.env
+.env.*
+!.env.example
+data/
+models/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# No reports, papers, document sources, backups or rendered pages
+report/
+Report/
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.tex
+# Public datasets downloaded separately; no raw audio or archives
+*.wav
+*.mp3
+*.flac
+*.zip
+*.7z
+evaluation/samples/
+# Local editor files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,278 @@
+{
+  "n": 168,
+  "successful": 168,
+  "correct": 152,
+  "accuracy": 0.9047619047619048,
+  "macro_f1": 0.9043437596610129,
+  "per_class": [
+    {
+      "label": "neutral",
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.888888888888889,
+      "support": 24
+    },
+    {
+      "label": "happy",
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1": 0.9090909090909091,
+      "support": 24
+    },
+    {
+      "label": "sad",
+      "precision": 0.88,
+      "recall": 0.9166666666666666,
+      "f1": 0.8979591836734694,
+      "support": 24
+    },
+    {
+      "label": "angry",
+      "precision": 0.8518518518518519,
+      "recall": 0.9583333333333334,
+      "f1": 0.9019607843137256,
+      "support": 24
+    },
+    {
+      "label": "fearful",
+      "precision": 0.9473684210526315,
+      "recall": 0.75,
+      "f1": 0.8372093023255814,
+      "support": 24
+    },
+    {
+      "label": "disgusted",
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1": 0.9565217391304348,
+      "support": 24
+    },
+    {
+      "label": "surprised",
+      "precision": 0.92,
+      "recall": 0.9583333333333334,
+      "f1": 0.9387755102040817,
+      "support": 24
+    }
+  ],
+  "confusion_matrix": [
+    [
+      24,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      20,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      22,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      23,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      2,
+      18,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      22,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      23
+    ]
+  ],
+  "truth_classes": [
+    "neutral",
+    "happy",
+    "sad",
+    "angry",
+    "fearful",
+    "disgusted",
+    "surprised"
+  ],
+  "prediction_classes": [
+    "neutral",
+    "happy",
+    "sad",
+    "angry",
+    "fearful",
+    "disgusted",
+    "surprised"
+  ],
+  "actors": [
+    {
+      "actor": 1,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 2,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 3,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 4,
+      "correct": 5,
+      "n": 7
+    },
+    {
+      "actor": 5,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 6,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 7,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 8,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 9,
+      "correct": 6,
+      "n": 7
+    },
+    {
+      "actor": 10,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 11,
+      "correct": 6,
+      "n": 7
+    },
+    {
+      "actor": 12,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 13,
+      "correct": 5,
+      "n": 7
+    },
+    {
+      "actor": 14,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 15,
+      "correct": 6,
+      "n": 7
+    },
+    {
+      "actor": 16,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 17,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 18,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 19,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 20,
+      "correct": 4,
+      "n": 7
+    },
+    {
+      "actor": 21,
+      "correct": 4,
+      "n": 7
+    },
+    {
+      "actor": 22,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 23,
+      "correct": 7,
+      "n": 7
+    },
+    {
+      "actor": 24,
+      "correct": 4,
+      "n": 7
+    }
+  ],
+  "actor_cluster_bootstrap_accuracy_95_percentile": [
+    0.8392857142857143,
+    0.9583333333333334
+  ],
+  "bootstrap_seed": 5772,
+  "bootstrap_replicates": 10000,
+  "inference_seconds": {
+    "total": 44.97816170018632,
+    "median": 0.2627152999921236,
+    "min": 0.19339169998420402,
+    "max": 0.4729102000128478,
+    "first": 0.4729102000128478
+  },
+  "total_audio_seconds": 613.5128958333333,
+  "pooled_rtf": 0.07331249596488526
+}

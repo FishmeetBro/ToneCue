@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "03-01-04-01-01-01-04",
+    "actor": 4,
+    "true_label": "sad",
+    "dataset_label": "sad",
+    "path": "samples/03-01-04-01-01-01-04.wav",
+    "archive_member": "Actor_04/03-01-04-01-01-01-04.wav",
+    "sha256": "8b6e0f419a113c05de859e17fcfb1af607991e99479d340ce38f4a713888b1c9",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 161762,
+    "duration": 3.370041666666667,
+    "candidate_count": 8,
+    "model_label": "neutral",
+    "scores": {
+      "angry": 5.005565071769524e-06,
+      "disgusted": 1.5703583358117612e-06,
+      "fearful": 4.4913625174558547e-07,
+      "happy": 4.553982307697879e-06,
+      "neutral": 0.9950233697891235,
+      "other": 1.6570414373973108e-08,
+      "sad": 0.004964024294167757,
+      "surprised": 9.182603548651969e-07,
+      "unknown": 9.546657686598792e-09
+    },
+    "suggested_label": "neutral",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_kvHqhM6CQlaER",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          5.005565071769524e-06,
+          1.5703583358117612e-06,
+          4.4913625174558547e-07,
+          4.553982307697879e-06,
+          0.9950233697891235,
+          1.6570414373973108e-08,
+          0.004964024294167757,
+          9.182603548651969e-07,
+          9.546657686598792e-09
+        ]
+      }
+    ],
+    "resampling_seconds": 0.00226979999570176,
+    "inference_seconds": 0.24207139998907223,
+    "target_sr": 16000,
+    "target_samples": 53921,
+    "rtf": 0.07183038785051783,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -47.01,
+      "spectral_centroid_hz": 2626.4,
+      "f0_median_hz": 231.9,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.2308
+    }
+  },
+  {
+    "id": "03-01-06-02-02-02-04",
+    "actor": 4,
+    "true_label": "fearful",
+    "dataset_label": "fearful",
+    "path": "samples/03-01-06-02-02-02-04.wav",
+    "archive_member": "Actor_04/03-01-06-02-02-02-04.wav",
+    "sha256": "3ff82cf213cd612a9e6aa8e06688304afda4cc3939740af7f9b325d7db488cd6",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 171371,
+    "duration": 3.5702291666666666,
+    "candidate_count": 8,
+    "model_label": "angry",
+    "scores": {
+      "angry": 0.9996981620788574,
+      "disgusted": 2.0212131857988425e-05,
+      "fearful": 0.0002605212212074548,
+      "happy": 3.2181981168832863e-06,
+      "neutral": 5.938540539318637e-07,
+      "other": 1.141110175240101e-07,
+      "sad": 4.112206624995451e-06,
+      "surprised": 1.283111942029791e-05,
+      "unknown": 7.215474795430055e-08
+    },
+    "suggested_label": "angry",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_jJSaDVfvVcIri",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          0.9996981620788574,
+          2.0212131857988425e-05,
+          0.0002605212212074548,
+          3.2181981168832863e-06,
+          5.938540539318637e-07,
+          1.141110175240101e-07,
+          4.112206624995451e-06,
+          1.283111942029791e-05,
+          7.215474795430055e-08
+        ]
+      }
+    ],
+    "resampling_seconds": 0.002334299962967634,
+    "inference_seconds": 0.26784859999315813,
+    "target_sr": 16000,
+    "target_samples": 57124,
+    "rtf": 0.07502280315614422,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -25.02,
+      "spectral_centroid_hz": 2345.0,
+      "f0_median_hz": 410.3,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.2737
+    }
+  },
+  {
+    "id": "03-01-06-01-02-01-09",
+    "actor": 9,
+    "true_label": "fearful",
+    "dataset_label": "fearful",
+    "path": "samples/03-01-06-01-02-01-09.wav",
+    "archive_member": "Actor_09/03-01-06-01-02-01-09.wav",
+    "sha256": "1a86a8e74ff9259c712d9feab6a37b5b0fac466b48ded6cf3c9ad4440392a691",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 150551,
+    "duration": 3.1364791666666667,
+    "candidate_count": 8,
+    "model_label": "neutral",
+    "scores": {
+      "angry": 0.01881903037428856,
+      "disgusted": 0.05014403909444809,
+      "fearful": 0.1518816500902176,
+      "happy": 0.036141443997621536,
+      "neutral": 0.4584282636642456,
+      "other": 0.00023268164659384638,
+      "sad": 0.13721072673797607,
+      "surprised": 0.14680637419223785,
+      "unknown": 0.0003357702516950667
+    },
+    "suggested_label": "review",
+    "review_required": true,
+    "raw_output": [
+      {
+        "key": "rand_key_qveF3q80tXAyZ",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          0.01881903037428856,
+          0.05014403909444809,
+          0.1518816500902176,
+          0.036141443997621536,
+          0.4584282636642456,
+          0.00023268164659384638,
+          0.13721072673797607,
+          0.14680637419223785,
+          0.0003357702516950667
+        ]
+      }
+    ],
+    "resampling_seconds": 0.0024022000143304467,
+    "inference_seconds": 0.2294842000119388,
+    "target_sr": 16000,
+    "target_samples": 50184,
+    "rtf": 0.07316618023509018,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -58.36,
+      "spectral_centroid_hz": 2613.8,
+      "f0_median_hz": 100.6,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.0064
+    }
+  },
+  {
+    "id": "03-01-07-02-02-02-11",
+    "actor": 11,
+    "true_label": "disgusted",
+    "dataset_label": "disgust",
+    "path": "samples/03-01-07-02-02-02-11.wav",
+    "archive_member": "Actor_11/03-01-07-02-02-02-11.wav",
+    "sha256": "9a0420d551fa102319f5de6230b24315c38e09a26c8c4d70ef9ee146b47f41aa",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 179379,
+    "duration": 3.7370625,
+    "candidate_count": 8,
+    "model_label": "angry",
+    "scores": {
+      "angry": 0.8408071994781494,
+      "disgusted": 0.15765197575092316,
+      "fearful": 4.3096231820527464e-05,
+      "happy": 0.00021090125665068626,
+      "neutral": 0.0010321211302652955,
+      "other": 8.546038770873565e-06,
+      "sad": 0.00021772591571789235,
+      "surprised": 1.652850187383592e-05,
+      "unknown": 1.2026495824102312e-05
+    },
+    "suggested_label": "angry",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_eM5jnanQRU85h",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          0.8408071994781494,
+          0.15765197575092316,
+          4.3096231820527464e-05,
+          0.00021090125665068626,
+          0.0010321211302652955,
+          8.546038770873565e-06,
+          0.00021772591571789235,
+          1.652850187383592e-05,
+          1.2026495824102312e-05
+        ]
+      }
+    ],
+    "resampling_seconds": 0.0023441999801434577,
+    "inference_seconds": 0.26201429998036474,
+    "target_sr": 16000,
+    "target_samples": 59793,
+    "rtf": 0.07011236766320197,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -37.76,
+      "spectral_centroid_hz": 2015.5,
+      "f0_median_hz": 149.5,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.3369
+    }
+  },
+  {
+    "id": "03-01-06-01-01-02-13",
+    "actor": 13,
+    "true_label": "fearful",
+    "dataset_label": "fearful",
+    "path": "samples/03-01-06-01-01-02-13.wav",
+    "archive_member": "Actor_13/03-01-06-01-01-02-13.wav",
+    "sha256": "bd53c88d361b9809a7df1c8547fd75a1d90ca0474d8ed9d72ecd4e5e8e66e93f",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 152152,
+    "duration": 3.1698333333333335,
+    "candidate_count": 8,
+    "model_label": "surprised",
+    "scores": {
+      "angry": 0.0005967543693259358,
+      "disgusted": 7.469053525710478e-05,
+      "fearful": 0.07195688784122467,
+      "happy": 5.849425360793248e-05,
+      "neutral": 7.250627095345408e-05,
+      "other": 8.705898153493763e-07,
+      "sad": 0.0004571117169689387,
+      "surprised": 0.9267824292182922,
+      "unknown": 2.9287079428286233e-07
+    },
+    "suggested_label": "surprised",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_MjBTWEfRFW9oI",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          0.0005967543693259358,
+          7.469053525710478e-05,
+          0.07195688784122467,
+          5.849425360793248e-05,
+          7.250627095345408e-05,
+          8.705898153493763e-07,
+          0.0004571117169689387,
+          0.9267824292182922,
+          2.9287079428286233e-07
+        ]
+      }
+    ],
+    "resampling_seconds": 0.0032148000318557024,
+    "inference_seconds": 0.20646730001317337,
+    "target_sr": 16000,
+    "target_samples": 50718,
+    "rtf": 0.06513506493922079,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -48.63,
+      "spectral_centroid_hz": 2445.0,
+      "f0_median_hz": 135.6,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.1698
+    }
+  },
+  {
+    "id": "03-01-07-01-01-01-13",
+    "actor": 13,
+    "true_label": "disgusted",
+    "dataset_label": "disgust",
+    "path": "samples/03-01-07-01-01-01-13.wav",
+    "archive_member": "Actor_13/03-01-07-01-01-01-13.wav",
+    "sha256": "f037007ad6da1a35ea56c6bf485e2fa3af23a8ac1f5343d57dc69c123283eb38",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 150550,
+    "duration": 3.136458333333333,
+    "candidate_count": 8,
+    "model_label": "neutral",
+    "scores": {
+      "angry": 9.008261514509286e-08,
+      "disgusted": 3.0363796099663887e-07,
+      "fearful": 2.3656269831917598e-08,
+      "happy": 6.245517738534545e-07,
+      "neutral": 0.9999269247055054,
+      "other": 2.595710668629181e-08,
+      "sad": 6.921311523910845e-07,
+      "surprised": 7.126975106075406e-05,
+      "unknown": 1.0104074243955097e-09
+    },
+    "suggested_label": "neutral",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_WzrObhr4Qcaqz",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          9.008261514509286e-08,
+          3.0363796099663887e-07,
+          2.3656269831917598e-08,
+          6.245517738534545e-07,
+          0.9999269247055054,
+          2.595710668629181e-08,
+          6.921311523910845e-07,
+          7.126975106075406e-05,
+          1.0104074243955097e-09
+        ]
+      }
+    ],
+    "resampling_seconds": 0.002161499985959381,
+    "inference_seconds": 0.2147531000082381,
+    "target_sr": 16000,
+    "target_samples": 50184,
+    "rtf": 0.06846993557220478,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -50.5,
+      "spectral_centroid_hz": 2218.3,
+      "f0_median_hz": 99.4,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.1529
+    }
+  },
+  {
+    "id": "03-01-03-01-02-02-15",
+    "actor": 15,
+    "true_label": "happy",
+    "dataset_label": "happy",
+    "path": "samples/03-01-03-01-02-02-15.wav",
+    "archive_member": "Actor_15/03-01-03-01-02-02-15.wav",
+    "sha256": "6c3d2d68904996ee687c1a23d92c7673340072187250984837387e19a0aea644",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 164965,
+    "duration": 3.4367708333333336,
+    "candidate_count": 8,
+    "model_label": "sad",
+    "scores": {
+      "angry": 2.392794340266846e-05,
+      "disgusted": 0.00013910120469518006,
+      "fearful": 0.0007596253999508917,
+      "happy": 0.039467040449380875,
+      "neutral": 0.0009587851236574352,
+      "other": 6.597996252821758e-05,
+      "sad": 0.9579260349273682,
+      "surprised": 0.0006410745554603636,
+      "unknown": 1.843852260208223e-05
+    },
+    "suggested_label": "sad",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_xchNar3OSsU5o",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          2.392794340266846e-05,
+          0.00013910120469518006,
+          0.0007596253999508917,
+          0.039467040449380875,
+          0.0009587851236574352,
+          6.597996252821758e-05,
+          0.9579260349273682,
+          0.0006410745554603636,
+          1.843852260208223e-05
+        ]
+      }
+    ],
+    "resampling_seconds": 0.00376330001745373,
+    "inference_seconds": 0.263813300000038,
+    "target_sr": 16000,
+    "target_samples": 54989,
+    "rtf": 0.0767619701148839,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -39.45,
+      "spectral_centroid_hz": 1809.5,
+      "f0_median_hz": 127.1,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.2209
+    }
+  },
+  {
+    "id": "03-01-03-01-02-01-20",
+    "actor": 20,
+    "true_label": "happy",
+    "dataset_label": "happy",
+    "path": "samples/03-01-03-01-02-01-20.wav",
+    "archive_member": "Actor_20/03-01-03-01-02-01-20.wav",
+    "sha256": "e2310ae83d95638dc000812bb7de0e021a9cdf56f1e0909e0ad53c0d35b1661c",
+    "source_sr": 48000,
+    "channels": 2,
+    "frames": 166566,
+    "duration": 3.470125,
+    "candidate_count": 8,
+    "model_label": "angry",
+    "scores": {
+      "angry": 0.8454405069351196,
+      "disgusted": 0.001119184191338718,
+      "fearful": 0.00010092479351442307,
+      "happy": 0.1505042314529419,
+      "neutral": 0.00047596817603334785,
+      "other": 2.335398858122062e-05,
+      "sad": 0.0021800680551677942,
+      "surprised": 0.00014466201537288725,
+      "unknown": 1.1052578884118702e-05
+    },
+    "suggested_label": "angry",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_qIIZVRTDWcK6h",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          0.8454405069351196,
+          0.001119184191338718,
+          0.00010092479351442307,
+          0.1505042314529419,
+          0.00047596817603334785,
+          2.335398858122062e-05,
+          0.0021800680551677942,
+          0.00014466201537288725,
+          1.1052578884118702e-05
+        ]
+      }
+    ],
+    "resampling_seconds": 0.004094399977475405,
+    "inference_seconds": 0.2808688000077382,
+    "target_sr": 16000,
+    "target_samples": 55522,
+    "rtf": 0.08093910161960684,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -42.08,
+      "spectral_centroid_hz": 2183.8,
+      "f0_median_hz": 228.6,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.3276
+    }
+  },
+  {
+    "id": "03-01-05-01-01-01-20",
+    "actor": 20,
+    "true_label": "angry",
+    "dataset_label": "angry",
+    "path": "samples/03-01-05-01-01-01-20.wav",
+    "archive_member": "Actor_20/03-01-05-01-01-01-20.wav",
+    "sha256": "4d76b3752ee3089db2e55a1b89975e357d917a6c64b2744f68f6fc581a5133f8",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 155356,
+    "duration": 3.2365833333333334,
+    "candidate_count": 8,
+    "model_label": "surprised",
+    "scores": {
+      "angry": 1.507601687933402e-08,
+      "disgusted": 1.0949901430024056e-08,
+      "fearful": 2.1139202388553713e-08,
+      "happy": 6.085225834340235e-08,
+      "neutral": 9.242334186865264e-08,
+      "other": 1.0474883183064776e-09,
+      "sad": 1.173116270791752e-08,
+      "surprised": 0.9999997615814209,
+      "unknown": 1.3153979641633562e-11
+    },
+    "suggested_label": "surprised",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_Sjfvp110lp8b9",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          1.507601687933402e-08,
+          1.0949901430024056e-08,
+          2.1139202388553713e-08,
+          6.085225834340235e-08,
+          9.242334186865264e-08,
+          1.0474883183064776e-09,
+          1.173116270791752e-08,
+          0.9999997615814209,
+          1.3153979641633562e-11
+        ]
+      }
+    ],
+    "resampling_seconds": 0.0035043999669142067,
+    "inference_seconds": 0.29001390002667904,
+    "target_sr": 16000,
+    "target_samples": 51786,
+    "rtf": 0.08960495379181102,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -49.77,
+      "spectral_centroid_hz": 1396.7,
+      "f0_median_hz": 200.0,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.2099
+    }
+  },
+  {
+    "id": "03-01-06-02-01-01-20",
+    "actor": 20,
+    "true_label": "fearful",
+    "dataset_label": "fearful",
+    "path": "samples/03-01-06-02-01-01-20.wav",
+    "archive_member": "Actor_20/03-01-06-02-01-01-20.wav",
+    "sha256": "55d8df431a462f22284ff9eb48523c6dc506d1673f5db3bea346c14c59e64530",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 203403,
+    "duration": 4.2375625,
+    "candidate_count": 8,
+    "model_label": "angry",
+    "scores": {
+      "angry": 0.9971166849136353,
+      "disgusted": 9.050564403878525e-05,
+      "fearful": 0.0018370019970461726,
+      "happy": 0.0006027049967087805,
+      "neutral": 1.1582777005969547e-05,
+      "other": 3.3820178941823542e-06,
+      "sad": 0.00029837412876076996,
+      "surprised": 3.853263478958979e-05,
+      "unknown": 1.5236507806548616e-06
+    },
+    "suggested_label": "angry",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_Z5kVY1RJkTfB7",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          0.9971166849136353,
+          9.050564403878525e-05,
+          0.0018370019970461726,
+          0.0006027049967087805,
+          1.1582777005969547e-05,
+          3.3820178941823542e-06,
+          0.00029837412876076996,
+          3.853263478958979e-05,
+          1.5236507806548616e-06
+        ]
+      }
+    ],
+    "resampling_seconds": 0.0031410999945364892,
+    "inference_seconds": 0.3265038999961689,
+    "target_sr": 16000,
+    "target_samples": 67801,
+    "rtf": 0.07704993141603668,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -20.86,
+      "spectral_centroid_hz": 2820.9,
+      "f0_median_hz": 432.4,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.2972
+    }
+  },
+  {
+    "id": "03-01-03-01-01-02-21",
+    "actor": 21,
+    "true_label": "happy",
+    "dataset_label": "happy",
+    "path": "samples/03-01-03-01-01-02-21.wav",
+    "archive_member": "Actor_21/03-01-03-01-01-02-21.wav",
+    "sha256": "324904ac04c624603040e39a9490bb1c55c51a7e5bbe72b7890710800f0c3db8",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 182582,
+    "duration": 3.8037916666666667,
+    "candidate_count": 8,
+    "model_label": "neutral",
+    "scores": {
+      "angry": 4.885808979615547e-10,
+      "disgusted": 1.0988390058974673e-10,
+      "fearful": 1.3526130736296604e-11,
+      "happy": 4.574441803129048e-08,
+      "neutral": 1.0,
+      "other": 2.176892563779398e-12,
+      "sad": 2.936869192282643e-09,
+      "surprised": 3.6928096691646317e-10,
+      "unknown": 2.8618260105445215e-12
+    },
+    "suggested_label": "neutral",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_F8zatH5sJEcXI",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          4.885808979615547e-10,
+          1.0988390058974673e-10,
+          1.3526130736296604e-11,
+          4.574441803129048e-08,
+          1.0,
+          2.176892563779398e-12,
+          2.936869192282643e-09,
+          3.6928096691646317e-10,
+          2.8618260105445215e-12
+        ]
+      }
+    ],
+    "resampling_seconds": 0.002830799960065633,
+    "inference_seconds": 0.2732800000230782,
+    "target_sr": 16000,
+    "target_samples": 60861,
+    "rtf": 0.07184410292968503,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -37.07,
+      "spectral_centroid_hz": 1822.3,
+      "f0_median_hz": 119.4,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.2304
+    }
+  },
+  {
+    "id": "03-01-04-01-02-02-21",
+    "actor": 21,
+    "true_label": "sad",
+    "dataset_label": "sad",
+    "path": "samples/03-01-04-01-02-02-21.wav",
+    "archive_member": "Actor_21/03-01-04-01-02-02-21.wav",
+    "sha256": "a775f7193d8ca596d17fca2d9fd0d66f46484c6d4caeab29f2c4bd495b172b58",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 201801,
+    "duration": 4.2041875,
+    "candidate_count": 8,
+    "model_label": "neutral",
+    "scores": {
+      "angry": 9.129841522549642e-14,
+      "disgusted": 2.719682186164314e-15,
+      "fearful": 5.273329609282551e-16,
+      "happy": 1.0495804122741606e-13,
+      "neutral": 1.0,
+      "other": 5.328838854689677e-16,
+      "sad": 3.5710670531763355e-13,
+      "surprised": 3.706109990295539e-14,
+      "unknown": 1.8134412123804646e-15
+    },
+    "suggested_label": "neutral",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_KJq7RcDzUhzwF",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          9.129841522549642e-14,
+          2.719682186164314e-15,
+          5.273329609282551e-16,
+          1.0495804122741606e-13,
+          1.0,
+          5.328838854689677e-16,
+          3.5710670531763355e-13,
+          3.706109990295539e-14,
+          1.8134412123804646e-15
+        ]
+      }
+    ],
+    "resampling_seconds": 0.004290500015486032,
+    "inference_seconds": 0.2844731999794021,
+    "target_sr": 16000,
+    "target_samples": 67267,
+    "rtf": 0.06766425141109957,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -44.56,
+      "spectral_centroid_hz": 1663.8,
+      "f0_median_hz": 99.4,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.1659
+    }
+  },
+  {
+    "id": "03-01-06-02-02-01-21",
+    "actor": 21,
+    "true_label": "fearful",
+    "dataset_label": "fearful",
+    "path": "samples/03-01-06-02-02-01-21.wav",
+    "archive_member": "Actor_21/03-01-06-02-02-01-21.wav",
+    "sha256": "a2578c80e9e819393789eab446c08361b7ad7877f8db79784764bdc1ae309309",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 180981,
+    "duration": 3.7704375,
+    "candidate_count": 8,
+    "model_label": "sad",
+    "scores": {
+      "angry": 1.5300831364584155e-05,
+      "disgusted": 9.707073331810534e-06,
+      "fearful": 0.01253996416926384,
+      "happy": 2.2590076696360484e-05,
+      "neutral": 1.2789298125426285e-05,
+      "other": 1.081072127817606e-06,
+      "sad": 0.9873888492584229,
+      "surprised": 9.081961252377369e-06,
+      "unknown": 6.111326911195647e-07
+    },
+    "suggested_label": "sad",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_RWnWHHvy1qnhK",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          1.5300831364584155e-05,
+          9.707073331810534e-06,
+          0.01253996416926384,
+          2.2590076696360484e-05,
+          1.2789298125426285e-05,
+          1.081072127817606e-06,
+          0.9873888492584229,
+          9.081961252377369e-06,
+          6.111326911195647e-07
+        ]
+      }
+    ],
+    "resampling_seconds": 0.002628000045660883,
+    "inference_seconds": 0.2374783999985084,
+    "target_sr": 16000,
+    "target_samples": 60327,
+    "rtf": 0.06298430884970468,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -30.37,
+      "spectral_centroid_hz": 2055.3,
+      "f0_median_hz": 144.1,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.1852
+    }
+  },
+  {
+    "id": "03-01-03-01-01-01-24",
+    "actor": 24,
+    "true_label": "happy",
+    "dataset_label": "happy",
+    "path": "samples/03-01-03-01-01-01-24.wav",
+    "archive_member": "Actor_24/03-01-03-01-01-01-24.wav",
+    "sha256": "46aaa34f387ef45dfff9958d425e08fd29b0c2f83e59eb8959c35a5c13418968",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 172973,
+    "duration": 3.6036041666666665,
+    "candidate_count": 8,
+    "model_label": "neutral",
+    "scores": {
+      "angry": 0.00028171564918011427,
+      "disgusted": 1.7737980670062825e-05,
+      "fearful": 3.6039109545527026e-05,
+      "happy": 0.00686313770711422,
+      "neutral": 0.9896849393844604,
+      "other": 5.3571952776110265e-06,
+      "sad": 0.003050828818231821,
+      "surprised": 5.843636245117523e-05,
+      "unknown": 1.9261767647549277e-06
+    },
+    "suggested_label": "neutral",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_KiKTru0bzE6Hi",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          0.00028171564918011427,
+          1.7737980670062825e-05,
+          3.6039109545527026e-05,
+          0.00686313770711422,
+          0.9896849393844604,
+          5.3571952776110265e-06,
+          0.003050828818231821,
+          5.843636245117523e-05,
+          1.9261767647549277e-06
+        ]
+      }
+    ],
+    "resampling_seconds": 0.0027726999833248556,
+    "inference_seconds": 0.2704467000439763,
+    "target_sr": 16000,
+    "target_samples": 57658,
+    "rtf": 0.07504894753580538,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -44.65,
+      "spectral_centroid_hz": 2284.3,
+      "f0_median_hz": 227.0,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.2652
+    }
+  },
+  {
+    "id": "03-01-06-01-01-01-24",
+    "actor": 24,
+    "true_label": "fearful",
+    "dataset_label": "fearful",
+    "path": "samples/03-01-06-01-01-01-24.wav",
+    "archive_member": "Actor_24/03-01-06-01-01-01-24.wav",
+    "sha256": "e5f5f73771e70754cfb9a7ec3c9371e00caf97a218c0fc5252065c3711d38b53",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 196997,
+    "duration": 4.104104166666667,
+    "candidate_count": 8,
+    "model_label": "sad",
+    "scores": {
+      "angry": 0.00014417896454688162,
+      "disgusted": 0.0023855187464505434,
+      "fearful": 0.40874338150024414,
+      "happy": 0.000246389681706205,
+      "neutral": 9.498996951151639e-05,
+      "other": 3.553193892003037e-05,
+      "sad": 0.5882378220558167,
+      "surprised": 9.12198520381935e-05,
+      "unknown": 2.1057237972854637e-05
+    },
+    "suggested_label": "sad",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_WOrAQjMjz3tGd",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          0.00014417896454688162,
+          0.0023855187464505434,
+          0.40874338150024414,
+          0.000246389681706205,
+          9.498996951151639e-05,
+          3.553193892003037e-05,
+          0.5882378220558167,
+          9.12198520381935e-05,
+          2.1057237972854637e-05
+        ]
+      }
+    ],
+    "resampling_seconds": 0.0038406000239774585,
+    "inference_seconds": 0.2953111000242643,
+    "target_sr": 16000,
+    "target_samples": 65666,
+    "rtf": 0.07195506937245078,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -33.14,
+      "spectral_centroid_hz": 2425.9,
+      "f0_median_hz": 333.3,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.3155
+    }
+  },
+  {
+    "id": "03-01-08-02-02-01-24",
+    "actor": 24,
+    "true_label": "surprised",
+    "dataset_label": "surprised",
+    "path": "samples/03-01-08-02-02-01-24.wav",
+    "archive_member": "Actor_24/03-01-08-02-02-01-24.wav",
+    "sha256": "f00df3f3eabee3dd3e1da72276776a90346dd5c5cf7e7cfa1b04f26b68b74a54",
+    "source_sr": 48000,
+    "channels": 1,
+    "frames": 176176,
+    "duration": 3.6703333333333332,
+    "candidate_count": 8,
+    "model_label": "fearful",
+    "scores": {
+      "angry": 8.463760605081916e-05,
+      "disgusted": 0.0037133535370230675,
+      "fearful": 0.9939326643943787,
+      "happy": 0.00015188418910838664,
+      "neutral": 1.7478087102063e-05,
+      "other": 5.4915849432291e-06,
+      "sad": 0.001233321032486856,
+      "surprised": 0.0008596935076639056,
+      "unknown": 1.3848415392203606e-06
+    },
+    "suggested_label": "fearful",
+    "review_required": false,
+    "raw_output": [
+      {
+        "key": "rand_key_0Hc0JSVSOy8lw",
+        "labels": [
+          "生气/angry",
+          "厌恶/disgusted",
+          "恐惧/fearful",
+          "开心/happy",
+          "中立/neutral",
+          "其他/other",
+          "难过/sad",
+          "吃惊/surprised",
+          "<unk>"
+        ],
+        "scores": [
+          8.463760605081916e-05,
+          0.0037133535370230675,
+          0.9939326643943787,
+          0.00015188418910838664,
+          1.7478087102063e-05,
+          5.4915849432291e-06,
+          0.001233321032486856,
+          0.0008596935076639056,
+          1.3848415392203606e-06
+        ]
+      }
+    ],
+    "resampling_seconds": 0.003021800017450005,
+    "inference_seconds": 0.32633959996746853,
+    "target_sr": 16000,
+    "target_samples": 58726,
+    "rtf": 0.08891279628575112,
+    "status": "ok",
+    "feature_summary": {
+      "rms_dbfs": -33.31,
+      "spectral_centroid_hz": 2363.8,
+      "f0_median_hz": 333.3,
+      "clipping_ratio": 0.0,
+      "voiced_frame_ratio": 0.3043
+    }
+  }
+]

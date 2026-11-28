@@ -1,0 +1,25 @@
+{
+  "purpose": "Function validation only; derived from frozen evaluation samples; not independent data",
+  "license": "CC BY-NC-SA 4.0",
+  "source": "https://zenodo.org/records/1188976",
+  "mapping": [
+    {
+      "source": "03-01-01-01-01-01-01",
+      "source_sha256": "c467aad2ca80b089dbd4c2ba0dd16be508e4ce08230f46d36a208b859dc7fbac",
+      "start": 1.0,
+      "end": 4.3033125000000005
+    },
+    {
+      "source": "03-01-03-02-01-02-01",
+      "source_sha256": "6f54c164f6c1ce34e5ec94b52749e9bb63a6adc3042eda9abb02f9aff847cb18",
+      "start": 5.3033125000000005,
+      "end": 8.940312500000001
+    },
+    {
+      "source": "03-01-04-01-01-02-01",
+      "source_sha256": "9c6bde015cb897b5ef6e37e8e5895a84635a6662ca515e762e9715b04a4d4cdc",
+      "start": 9.940312500000001,
+      "end": 13.5105625
+    }
+  ]
+}
