@@ -20,11 +20,12 @@
     "tokens.txt": "654625c18ef0f0583441a3b811c20904f2cf30febb716f32e14810b8e6bb715c",
     "publisher_manifest.json": "0027a4234f03c071ec0f662dcf51920350ef56c5fe2d83b25b3326e3a0de8ce3"
   },
-  "model_dir": "C:\\Users\\86180\\Documents\\ChatGPT\\5772report\\speech_tagger\\models\\emotion2vec_plus_base",
+  "model_dir": "<LOCAL_MODEL_DIRECTORY>",
   "target_sr": 16000,
   "resampling": "scipy.signal.resample_poly; strongest mean-square channel",
   "thresholds": {
     "top_score": 0.55,
     "margin": 0.15
-  }
+  },
+  "path_note": "Publication copy: machine-specific model directory omitted; model hashes and recorded measurements are unchanged. Runtime configuration is separate."
 }

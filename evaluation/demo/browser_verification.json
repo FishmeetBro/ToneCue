@@ -15,11 +15,7 @@
     "CSV and JSON times and effective labels match",
     "SRT contains correction"
   ],
-  "screenshots": [
-    "01_prepared.png",
-    "02_analyzed.png",
-    "03_corrected_filter.png",
-    "04_features.png"
-  ],
-  "note": "Correction is a deliberate workflow test, not a new ground-truth annotation. Public constructed track excluded from accuracy sample count."
+  "screenshots": [],
+  "note": "Correction is a deliberate workflow test, not a new ground-truth annotation. Public constructed track excluded from accuracy sample count.",
+  "evidence_note": "Historical browser checks retained unchanged. Screenshots of a previous interface are omitted from this distribution; this file does not assert a new browser run for later interface revisions."
 }

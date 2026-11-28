@@ -10,7 +10,7 @@ venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-# No reports, papers, document sources, backups or rendered pages
+# Generated documents and local build artifacts
 report/
 Report/
 *.pdf
@@ -30,3 +30,6 @@ evaluation/samples/
 .idea/
 Thumbs.db
 .DS_Store
+
+# Previous interface captures
+evaluation/demo/0[1-4]_*.png
